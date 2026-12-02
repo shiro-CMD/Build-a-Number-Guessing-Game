@@ -53,3 +53,4 @@ fi
 echo "You guessed it in $TRIES tries. The secret number was $SECRET. Nice job!"
 # validates guesses are integers
 # stores games played and best game
+# higher/lower hints
